@@ -1,0 +1,61 @@
+{
+  "business": {
+    "name": "LIG Insurance Services Inc.",
+    "tagline": "Protecting People Just Like Family",
+    "description": "Independent insurance agency serving Tustin and surrounding California communities by protecting people just like family members.",
+    "phone": "(714) 486-1824",
+    "fax": "(714) 790-3599",
+    "email": "info@teamlig.net",
+    "address": {
+      "street": "17480 E. 17th Street #102",
+      "city": "Tustin",
+      "state": "CA",
+      "zip": "92780"
+    },
+    "hours": {
+      "weekdays": "Monday–Friday: 9:00am – 6:00pm",
+      "saturday": "Saturday: 10:00am – 1:00pm"
+    },
+    "website": "https://www.teamlig.net/",
+    "social": {
+      "facebook": true,
+      "twitter": true,
+      "linkedin": true,
+      "youtube": true
+    }
+  },
+  "carriers": [
+    "Progressive",
+    "Travelers",
+    "Liberty Mutual",
+    "Mutual of Omaha",
+    "Hagerty",
+    "Foremost Insurance Group"
+  ],
+  "licensedStates": [
+    "Arizona", "California", "Colorado", "Florida", "Michigan",
+    "Missouri", "North Carolina", "Nevada", "South Carolina", "Texas", "Virginia"
+  ],
+  "services": [
+    { "name": "Auto Insurance", "icon": "auto.webp" },
+    { "name": "Homeowners Insurance", "icon": "home.webp" },
+    { "name": "Business Insurance", "icon": "business.webp" },
+    { "name": "Life Insurance", "icon": "life.webp" },
+    { "name": "Health Insurance", "icon": null },
+    { "name": "Renters Insurance", "icon": null },
+    { "name": "Final Expense Insurance", "icon": null },
+    { "name": "Earthquake Insurance", "icon": null },
+    { "name": "Landlord Insurance", "icon": null },
+    { "name": "Long Term Care Insurance", "icon": null },
+    { "name": "Medicare Supplement", "icon": null },
+    { "name": "Annuities", "icon": null },
+    { "name": "Disability Insurance", "icon": null },
+    { "name": "Notary Services", "icon": null },
+    { "name": "DMV Services", "icon": null }
+  ],
+  "about": {
+    "text": "LIG Insurance Services Inc. takes great pride in the quality of service we provide for our customers. We are knowledgeable about both insurance and our clientele, offering support for claims, payments, and coverage questions. With the years of experience we bring to the table there isn't much we haven't seen before, and you never know when that's going to come in handy.",
+    "mission": "We are an independent insurance agency serving Tustin and surrounding California communities, dedicated to protecting people just like family members.",
+    "image": "about.webp"
+  }
+}
